@@ -1,5 +1,5 @@
-/* --- WORK 1 HERO --- */
-.work-hero {
+/* --- WORK 3 HERO --- */
+.work-hero-3 {
   display: flex;
   flex-direction: row;
   align-items: flex-end;
@@ -7,7 +7,7 @@
   background-color: #290707;
   height: 90vh;
   background-repeat: no-repeat;
-  background-size: contain;
+  background-size: cover;
   background-position: center;
   padding: 2rem;
 }
@@ -19,22 +19,22 @@
   gap: 1rem;
 }
 
-/* --- WORK 1 HERO --- */
+/* --- WORK 3 HERO --- */
 
-/* --- WORK 1 - INTRO --- */
+/* --- WORK 3 - INTRO --- */
 
-.what-is-work-1 {
+.what-is-work-3 {
   margin: 2rem;
-  background: url("../Assets/Work1/pexels-img-3.jpg");
+  background: url("../Assets/Work3/housesImg.jpeg");
   height: 90vh;
   width: auto;
   background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
+  background-size: 130%;
+  background-position: bottom;
   padding: 3rem;
 }
 
-.what-is-work-1-text-layout {
+.what-is-work-3-text-layout {
   display: flex;
   flex-direction: column;
   width: 35vw;
@@ -42,92 +42,88 @@
   gap: 1rem;
 }
 
-/* --- WORK 1 - INTRO --- */
+/* --- WORK 3 - INTRO --- */
 
-/* --- WORK 1 - PHOTOSTORY*/
-
-.photostory-work-1 {
+/* --- WORK 3 - PHOTOSTORY*/
+.photography-work3-layout {
   display: flex;
   flex-direction: column;
   gap: 1rem;
+  padding: 2rem;
+}
+.photo-3-row {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr 1fr 1fr; /* wide photo gets more space */
+  gap: 12px;
+  height: clamp(180px, 25vw, 400px); /* one shared row height */
+}
+.photo-3-row img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* fills the cell without stretching */
+}
+
+/* --- WORK 3 -PHOTOSTORY --- */
+
+/* --- WORK 3 - EDITING --- */
+
+/* Safety net: no image can ever be bigger than its container */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.editing-3 {
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr)); /* two equal columns */
+  gap: 2rem;
+  align-items: start;
+}
+
+.editing-item-3 {
+  display: flex;
+  flex-direction: column;
+  min-width: 0; /* stops big images from stretching the column */
+  gap: 1.5rem;
+}
+
+.edit-3-row {
+  display: flex;
+  align-items: flex-end; /* images share a bottom line */
+  gap: 12px;
+}
+
+.edit-3-row img {
+  flex: 1 1 0; /* each image takes an equal share of the row */
+  min-width: 0; /* allows the images to shrink */
+  height: auto; /* keeps each image's own proportions */
+}
+
+/* --- WORK 3 - EDITING --- */
+
+/* --- WORK 3 - FINAL COMPOSTIION --- */
+
+.final-composition-3 {
+  display: flex;
+  flex-direction: column;
   background-color: black;
   padding: 2rem;
-}
-
-.photostory-container {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1rem;
-  width: 100%;
-}
-
-.photostory-big-img {
-  width: 100%;
-}
-
-.photostory-small-img {
-  width: 100%;
-}
-
-.photostory-small-img-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: 1fr 1fr;
-  gap: 1rem;
-}
-
-.photostory-text-layout {
-  display: flex;
-  flex-direction: column;
-  width: 60vw;
   color: white;
-  gap: 1rem;
+  gap: 1.5rem;
 }
 
-/* --- WORK 1 -PHOTOSTORY --- */
-
-/* --- COMPOSTIION --- */
-
-.composition-work-1 {
-  padding: 2rem;
-}
-
-.composition-container-work-1 {
+.final-compposition-3-img-layout {
   display: flex;
   flex-direction: row;
-  gap: 1rem;
-  align-items: flex-end;
-}
-
-.composition-img-layout {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
-  width: 70%;
-}
-
-.composition-img {
   width: 100%;
+  gap: 1rem;
 }
 
-.composition-text-layout {
-  width: 30%;
+.final-compposition-3-img-layout img {
+  width: 33%; /* fill the column */
+  height: auto; /* keep proportions */
+  display: block;
 }
-
-/* --- COMPOSITION --- */
-
-/* --- FINAL PRODUCT --- */
-
-.main-container {
-  display: flex;
-  margin: 2rem;
-  background: url("../Assets/Work1/final-product.chaos.png");
-  height: 90vh;
-  width: auto;
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
-  padding: 3rem;
-  justify-content: flex-end;
-  text-align: end;
-}
+/* --- WORK 3 - FINAL COMPOSTIION --- */
